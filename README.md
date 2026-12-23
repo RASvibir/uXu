@@ -4,7 +4,7 @@
 
 uXu is **set up independently**. It is open source (MIT). It is not a product of any studio, and it does not speak for archives that register here.
 
-**Live:** [https://rasvibir.github.io/uXu/](https://rasvibir.github.io/uXu/)  
+**Live:** [https://uxu.myrizzume.me/](https://uxu.myrizzume.me/)
 **Repo:** [https://github.com/RASvibir/uXu](https://github.com/RASvibir/uXu)  
 **Invite app:** Install **uXu** from the live page (PWA wordmark icon). The public invite does **not** brand itself as `0?0`.
 
